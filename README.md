@@ -21,7 +21,7 @@ Proje yapısı, kodun daha anlaşılır ve düzenli olması amacıyla
 sayesinde her sınıfın görevi net bir şekilde ayrılmıştır.
 
 ## 🎥 Proje Tanıtım Videosu
-https://youtu.be/cxJyyy-cqcM
+-
 
 ## 📂 Proje Yapısı
 
